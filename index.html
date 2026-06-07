@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<div id="formulario">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>    
+    <fieldset id="dentro">
+<h1>Formulario Registro torneo valorant</h1>
+<label for="Nombre completo">Nombre completo</label><br>
+<input type="text" id="nombre">
+<br><br>
+<label for="Riot ID">Riot ID</label><br>
+<input type="text" pattern="^[a-zA-Z0-9\s]{3,16}#[a-zA-Z0-9]{3,5}$"placeholder="Ej:Jugador#LAS" required>
+<input type="submit" value="verificar">
+<br><br>
+<label for="Correo">Correo institucional</label><br>
+<input type="email" required>
+<br><br>
+<label for="Edad">Edad</label><br>
+<input type="number" min="17" required>
+<br><br>
+<label for="Rango">Rango</label><br>
+<select name="Rango" id="Rango" required>
+    <option value="hierro">Hierro</option>
+    <option value="bronce">Bronce</option>
+    <option value="plata">Plata</option>
+    <option value="oro">Oro</option>
+    <option value="platino">Platino</option>
+    <option value="diamante">Diamante</option>
+    <option value="ascendente">Ascendente</option>
+    <option value="radiante">Radiante</option>
+</select>
+<br><br>
+<input type="submit" value="Subir formulario">
+</body>
+</fieldset>
+</div>
